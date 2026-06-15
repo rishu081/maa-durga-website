@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maa Durga Enterprises</title>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-weight: bold;
+    color: #8b0000;
+}
+
+/* Hero */
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('makhana.png'); /* YOUR IMAGE */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 50px;
+}
+
+.hero p {
+    margin-top: 10px;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 30px;
+    background: #25D366;
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+}
+
+/* Section */
+.section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* Product */
+.product {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.product img {
+    width: 300px;
+    border-radius: 15px;
+}
+
+.product-text {
+    max-width: 400px;
+    text-align: left;
+}
+
+/* Footer */
+footer {
+    background: #8b0000;
+    color: white;
+    padding: 15px;
+}
+
+/* WhatsApp */
+.whatsapp-float {
+    position: fixed;
+    bottom: 40px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    text-decoration: none;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 30px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <div class="logo">Maa Durga Enterprises</div>
+</div>
+
+<section class="hero">
+    <div>
+        <h1>Premium Bihar Makhana</h1>
+        <p>Pure • Healthy • High Quality</p>
+        <a href="https://wa.me/917903875163" class="btn">Order Now</a>
+    </div>
+</section>
+
+<section class="section">
+    <h2>About Us</h2>
+    <p>We supply high-quality makhana directly from Bihar farms.</p>
+</section>
+
+<section class="section">
+    <div class="product">
+
+        <!-- SAME IMAGE -->
+        <img src="makhana.png" alt="Makhana">
+
+        <div class="product-text">
+            <h2>Premium Makhana</h2>
+            <p>Top-quality makhana perfect for healthy snacks and bulk orders.</p>
+            <a href="https://wa.me/917903875163" class="btn">Order on WhatsApp</a>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <h2>Contact</h2>
+    <p>📞 7903875163</p>
+    <p>📧 arnavranjan9955@gmail.com</p>
+</section>
+
+<footer>
+    <p>© 2026 Maa Durga Enterprises</p>
+</footer>
+
+<a href="https://wa.me/917903875163" class="whatsapp-float">💬</a>
+
+</body>
+</html>
